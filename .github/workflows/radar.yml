@@ -1,0 +1,45 @@
+name: Radar Instagram
+
+on:
+  schedule:
+    # 05:00 UTC = 06:00 in inverno e 07:00 in estate (ora italiana),
+    # sempre prima del menu delle 7:45.
+    - cron: "0 5 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Legge le pagine Instagram
+        env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
+        run: python radar.py
+
+      - name: Salva i dati nel repository
+        if: always()
+        run: |
+          git config user.name "moneyadvisor-radar"
+          git config user.email "radar@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "Nessun dato nuovo."
+          else
+            git commit -m "Radar $(TZ=Europe/Rome date +'%Y-%m-%d %H:%M')"
+            git push
+          fi
