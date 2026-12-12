@@ -23,3 +23,7 @@ Per provarlo subito: scheda **Actions** › Radar Instagram › **Run workflow**
 Il token di Meta dura 60 giorni. Quando scade, `data/report.md` mostra un avviso e GitHub manda un'email di errore. Per rinnovarlo: Graph API Explorer › Generate Access Token (app moneyadvisor radar, stessi 6 permessi) › Debugger del token › Extend Access Token, poi aggiorna il segreto `INSTAGRAM_TOKEN`.
 
 Il token non va mai scritto in un file di questo repository.
+
+## Immagini per Instagram
+
+`tools/render_artboards.py` trasforma le tavole di un carosello (file `.dc.html` del canvas Design) in JPEG pronti da caricare: slide 1080×1350 e storie 1080×1920. In `assets/` ci sono i loghi, chiamati con l'id con cui sono caricati nei canvas. I font si scaricano con `npm install @fontsource/montserrat @fontsource/inter`.
