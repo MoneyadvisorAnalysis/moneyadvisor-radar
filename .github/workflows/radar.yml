@@ -2,9 +2,9 @@ name: Radar Instagram
 
 on:
   schedule:
-    # 05:00 UTC = 06:00 in inverno e 07:00 in estate (ora italiana),
+    # 03:00 UTC = 04:00 in inverno e 05:00 in estate (ora italiana): GitHub a volte parte con ore di ritardo,
     # sempre prima del menu delle 7:45.
-    - cron: "0 5 * * *"
+    - cron: "0 3 * * *"
   workflow_dispatch: {}
 
 permissions:

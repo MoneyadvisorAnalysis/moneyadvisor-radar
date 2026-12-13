@@ -6,7 +6,7 @@ Ogni mattina legge gli ultimi post delle pagine Instagram elencate in `pages.csv
 
 - `pages.csv`: le pagine monitorate, con il ruolo di ciascuna e cosa l'agente può prenderne. Per aggiungere o togliere una pagina basta modificare questo file. Funziona solo con account professionali (Business o Creator).
 - `radar.py`: lo script. Usa solo Python standard.
-- `.github/workflows/radar.yml`: la programmazione (ogni giorno alle 05:00 UTC, cioè le 6:00 in inverno e le 7:00 in estate).
+- `.github/workflows/radar.yml`: la programmazione (ogni giorno alle 03:00 UTC, cioè le 4:00 in inverno e le 5:00 in estate: GitHub a volte parte con ore di ritardo).
 - `data/report.md`: la sintesi del giorno. `data/posts.csv`: lo storico di tutti i post visti. `data/snapshots/`: i dati grezzi giorno per giorno.
 
 ## Configurazione (una volta sola)
