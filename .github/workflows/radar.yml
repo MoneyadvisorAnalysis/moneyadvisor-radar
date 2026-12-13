@@ -31,6 +31,11 @@ jobs:
           IG_USER_ID: ${{ vars.IG_USER_ID }}
         run: python radar.py
 
+      - name: Legge i blog
+        if: always()
+        continue-on-error: true
+        run: python blogs.py
+
       - name: Salva i dati nel repository
         if: always()
         run: |

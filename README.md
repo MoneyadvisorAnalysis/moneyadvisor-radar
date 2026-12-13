@@ -9,6 +9,10 @@ Ogni mattina legge gli ultimi post delle pagine Instagram elencate in `pages.csv
 - `.github/workflows/radar.yml`: la programmazione (ogni giorno alle 03:00 UTC, cioè le 4:00 in inverno e le 5:00 in estate: GitHub a volte parte con ore di ritardo).
 - `data/report.md`: la sintesi del giorno. `data/posts.csv`: lo storico di tutti i post visti. `data/snapshots/`: i dati grezzi giorno per giorno.
 
+## Blog
+
+`blogs.py` controlla ogni notte i siti di `blogs.csv` (SCF, consulenti, divulgatori) e scrive in `data/blogs.md` solo gli articoli nuovi. Per aggiungere un sito basta una riga in `blogs.csv` con l'indirizzo della pagina del blog. I siti che non rispondono finiscono in fondo al report, sotto "Siti non letti".
+
 ## Configurazione (una volta sola)
 
 In GitHub, nel repository: **Settings › Secrets and variables › Actions**.
