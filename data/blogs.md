@@ -1,12 +1,15 @@
-# Radar blog · 16/12/2026 04:36
+# Radar blog · 17/12/2026 04:34
 
 Articoli nuovi dall'ultimo controllo sui siti di blogs.csv. Servono come radar dei temi: non vanno copiati né riscritti, e non si riprendono mai titoli o prodotti consigliati.
 
 ### SoldiExpert SCF - MoneyReport · SCF
 
-- [Mediolanum US Collection: investire in America, ma a quale prezzo?](https://soldiexpert.com/moneyreport/mediolanum-us-collection-opinioni/162117/?utm_source=moneycontroller&utm_medium=feedrss) (2026-12-15)
-- [Mediolanum Global Leaders: leader mondiali sì, ma costi elevatissimi e rendimenti poco convincenti](https://soldiexpert.com/moneyreport/mediolanum-global-leaders-opinioni/162083/?utm_source=moneycontroller&utm_medium=feedrss) (2026-12-15)
-- [Come difendersi dalle truffe deepfake: attenzione ai finti annunci su Salvatore Gaziano e SoldiExpert SCF](https://soldiexpert.com/moneyreport/come-difendersi-dalle-truffe-deepfake-attenzione-ai-finti-annunci-di-salvatore-gaziano-e-soldiexpert-scf/160807/?utm_source=moneycontroller&utm_medium=feedrss) (2026-12-14)
+- [Cat Bond: come guadagnare sulle catastrofi e quando si rischia di perdere tutto](https://soldiexpert.com/moneyreport/cat-bond-cosa-sono-rendimenti-rischi/31920/?utm_source=moneycontroller&utm_medium=feedrss) (2026-12-16)
+- [Mediolanum Coupon Strategy Collection: le cedole non cancellano i costi](https://soldiexpert.com/moneyreport/mediolanum-coupon-strategy-collection-opinioni/162183/?utm_source=moneycontroller&utm_medium=feedrss) (2026-12-16)
+
+### Online SIM · SIM (divulgazione su fondi e fisco)
+
+- [Tredicesima: come trasformarla in un progetto di risparmio](https://www.onlinesim.it/blog/tredicesima-come-trasformarla-in-un-progetto-di-risparmio/) (2026-12-16)
 
 ## Siti non letti
 
