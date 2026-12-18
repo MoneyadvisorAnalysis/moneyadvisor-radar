@@ -1,15 +1,15 @@
-# Radar blog · 17/12/2026 04:34
+# Radar blog · 18/12/2026 04:39
 
 Articoli nuovi dall'ultimo controllo sui siti di blogs.csv. Servono come radar dei temi: non vanno copiati né riscritti, e non si riprendono mai titoli o prodotti consigliati.
 
 ### SoldiExpert SCF - MoneyReport · SCF
 
-- [Cat Bond: come guadagnare sulle catastrofi e quando si rischia di perdere tutto](https://soldiexpert.com/moneyreport/cat-bond-cosa-sono-rendimenti-rischi/31920/?utm_source=moneycontroller&utm_medium=feedrss) (2026-12-16)
-- [Mediolanum Coupon Strategy Collection: le cedole non cancellano i costi](https://soldiexpert.com/moneyreport/mediolanum-coupon-strategy-collection-opinioni/162183/?utm_source=moneycontroller&utm_medium=feedrss) (2026-12-16)
+- [Eurizon Azioni Europa: perché il fondo resta così indietro rispetto al mercato](https://soldiexpert.com/moneyreport/fondo-eurizon-azioni-europa-it0001050167-opinioni/144083/?utm_source=moneycontroller&utm_medium=feedrss) (2026-12-17)
 
 ### Online SIM · SIM (divulgazione su fondi e fisco)
 
-- [Tredicesima: come trasformarla in un progetto di risparmio](https://www.onlinesim.it/blog/tredicesima-come-trasformarla-in-un-progetto-di-risparmio/) (2026-12-16)
+- [Cosa succede se la BCE alza i tassi e cosa cambia per gli investitori](https://www.onlinesim.it/blog/cosa-succede-dopo-il-rialzo-dei-tassi-della-bce/) (2026-12-17)
+- [Investire in obbligazioni nel 2027: dove e come scegliere](https://www.onlinesim.it/blog/investire-in-obbligazioni-nel-2027-dove-e-come-scegliere/) (2026-12-17)
 
 ## Siti non letti
 
