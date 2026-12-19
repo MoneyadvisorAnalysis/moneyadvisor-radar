@@ -1,15 +1,14 @@
-# Radar blog · 18/12/2026 04:39
+# Radar blog · 19/12/2026 04:33
 
 Articoli nuovi dall'ultimo controllo sui siti di blogs.csv. Servono come radar dei temi: non vanno copiati né riscritti, e non si riprendono mai titoli o prodotti consigliati.
 
 ### SoldiExpert SCF - MoneyReport · SCF
 
-- [Eurizon Azioni Europa: perché il fondo resta così indietro rispetto al mercato](https://soldiexpert.com/moneyreport/fondo-eurizon-azioni-europa-it0001050167-opinioni/144083/?utm_source=moneycontroller&utm_medium=feedrss) (2026-12-17)
+- [Anima America, un fondo che è una manna per i suoi collocatori](https://soldiexpert.com/moneyreport/anima-america-it0001040093-opinioni/144097/?utm_source=moneycontroller&utm_medium=feedrss) (2026-12-18)
 
 ### Online SIM · SIM (divulgazione su fondi e fisco)
 
-- [Cosa succede se la BCE alza i tassi e cosa cambia per gli investitori](https://www.onlinesim.it/blog/cosa-succede-dopo-il-rialzo-dei-tassi-della-bce/) (2026-12-17)
-- [Investire in obbligazioni nel 2027: dove e come scegliere](https://www.onlinesim.it/blog/investire-in-obbligazioni-nel-2027-dove-e-come-scegliere/) (2026-12-17)
+- [Investire con i PAC: come funziona, rischi  e rendimenti](https://www.onlinesim.it/blog/investire-con-i-pac-la-guida/) (2026-12-18)
 
 ## Siti non letti
 
