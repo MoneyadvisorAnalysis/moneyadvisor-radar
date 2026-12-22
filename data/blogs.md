@@ -1,8 +1,10 @@
-# Radar blog · 21/12/2026 04:48
+# Radar blog · 22/12/2026 04:43
 
 Articoli nuovi dall'ultimo controllo sui siti di blogs.csv. Servono come radar dei temi: non vanno copiati né riscritti, e non si riprendono mai titoli o prodotti consigliati.
 
-Nessun articolo nuovo.
+### Online SIM · SIM (divulgazione su fondi e fisco)
+
+- [Ottimizzazione fiscale di fine anno: cosa fare entro il 31 dicembre](https://www.onlinesim.it/blog/ottimizzazione-fiscale-fine-anno-per-chi-investe/) (2026-12-21)
 
 ## Siti non letti
 
