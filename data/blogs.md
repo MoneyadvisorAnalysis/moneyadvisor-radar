@@ -1,4 +1,4 @@
-# Radar blog · 26/12/2026 04:38
+# Radar blog · 27/12/2026 04:43
 
 Articoli nuovi dall'ultimo controllo sui siti di blogs.csv. Servono come radar dei temi: non vanno copiati né riscritti, e non si riprendono mai titoli o prodotti consigliati.
 
