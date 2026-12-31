@@ -1,10 +1,14 @@
-# Radar blog · 30/12/2026 04:46
+# Radar blog · 31/12/2026 04:44
 
 Articoli nuovi dall'ultimo controllo sui siti di blogs.csv. Servono come radar dei temi: non vanno copiati né riscritti, e non si riprendono mai titoli o prodotti consigliati.
 
+### Consulenza Vincente (Fabrizio Taccuso) · consulente autonomo
+
+- [Come investire un milione di euro nel 2027: strategia, asset allocation e rischi da gestire](https://www.consulenzavincente.it/come-investire-1-milione-di-euro/) (2026-12-30)
+
 ### Online SIM · SIM (divulgazione su fondi e fisco)
 
-- [Dove va il capitale mondiale? La nuova mappa degli investimenti](https://www.onlinesim.it/blog/dove-va-il-capitale-mondiale-la-nuova-mappa-degli-investimenti/) (2026-12-29)
+- [Comprare emozioni: come l’economia delle esperienze trasforma i consumi](https://www.onlinesim.it/blog/comprare-emozioni-come-economia-delle-esperienze-trasforma-i-consumi/) (2026-12-30)
 
 ## Siti non letti
 
